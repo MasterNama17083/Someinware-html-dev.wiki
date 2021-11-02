@@ -11,7 +11,9 @@ Yep. It's beta version is here. Final version is coming will be soon!
 No, Doesn't have a bugs.
 
 ## 5. Why I got location moved said error message?
-Click here download link. Find to **HTMLTest** folder and go all HTML files and find word >> `mainadmin` to __[Write your Username]__ write username yourself.
+![](https://i.ibb.co/jh7GxWk/image.png)
+
+Click to **Code** and select **Download ZIP** and extract zip file yourself and where to put location >> `Desktop`. Find to **HTMLTest** folder and go all HTML files and find word >> `mainadmin` to __[Write your Username]__ write username yourself.
 
 **Preview:** `<a href="file:///C:/Users/mainadmin/Desktop/HTMLTest/WebsHTML/aboutpage.html"`
 
