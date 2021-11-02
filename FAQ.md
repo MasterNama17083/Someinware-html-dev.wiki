@@ -11,7 +11,7 @@ Yep. It's beta version is here. Final version is coming will be soon!
 No, Doesn't have a bugs.
 
 ## 5. Why I got location moved said error message?
-Click here download link. Find to **HTMLTest** folder and go all HTML files and find word >> _**mainadmin**_ to `[Write your Username]` write username yourself.
+Click here download link. Find to **HTMLTest** folder and go all HTML files and find word >> `mainadmin` to __[Write your Username]__ write username yourself.
 
 **Preview:** `<a href="file:///C:/Users/mainadmin/Desktop/HTMLTest/WebsHTML/aboutpage.html"`
 
